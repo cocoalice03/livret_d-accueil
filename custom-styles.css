@@ -1,0 +1,11 @@
+/* Custom styles to make all navigation links white */
+a[data-discover="true"] {
+    color: white !important;
+}
+
+/* If you want individual navigation links to be white, use this instead: */
+/* a[href="/mes-etudes"],
+a[href="/mon-ifmk"],
+a[href="/mes-aides"] {
+    color: white !important;
+} */
