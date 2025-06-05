@@ -1,4 +1,4 @@
-modules = ["web"]
+modules = ["python-3.10:v18-20230807-322e88b"]
 
 [nix]
 channel = "stable-24_05"
@@ -13,4 +13,4 @@ mode = "sequential"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "python -m http.server 5000"
+args = "npx serve . -p 5000"
